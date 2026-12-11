@@ -370,10 +370,10 @@ p {
   justify-content: center;
   margin-bottom: 16px;
   border-radius: 16px;
-  background: linear-gradient(90deg, #0d99ff 0%, #8b5cf6 50%, #0d99ff 100%);
+  background: linear-gradient(90deg, #8b5e3c 0%, #5c3a21 50%, #8b5e3c 100%);
   background-size: 200% 100%;
-  color: var(--color-primary);
-  box-shadow: 0 8px 20px -8px rgba(99, 102, 241, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.35);
+  color: var(--color-white);
+  box-shadow: 0 8px 20px -8px rgba(92, 58, 33, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.35);
   transition: box-shadow var(--transition);
 }
 
@@ -384,13 +384,13 @@ p {
 }
 
 .service-icon .icon-fill {
-  fill: rgba(255, 255, 255, 0.45);
+  fill: rgba(255, 255, 255, 0.35);
   stroke: none;
 }
 
 .service-card:hover .service-icon {
   animation: icon-float 1.6s ease-in-out infinite, icon-gradient 3s linear infinite;
-  box-shadow: 0 14px 28px -10px rgba(139, 92, 246, 0.75), inset 0 1px 0 rgba(255, 255, 255, 0.35);
+  box-shadow: 0 14px 28px -10px rgba(92, 58, 33, 0.72), inset 0 1px 0 rgba(255, 255, 255, 0.45);
 }
 
 .service-card:hover .service-icon svg {
@@ -418,8 +418,8 @@ p {
 }
 
 @keyframes icon-glow {
-  0%, 100% { fill: rgba(255, 255, 255, 0.45); }
-  50% { fill: rgba(255, 255, 255, 0.8); }
+  0%, 100% { fill: rgba(255, 255, 255, 0.35); }
+  50% { fill: rgba(255, 255, 255, 0.75); }
 }
 
 @media (prefers-reduced-motion: reduce) {
